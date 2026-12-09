@@ -350,10 +350,12 @@ These solutions aren't efficient and not even solved using the DSA Concepts. How
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/thatcodingcinephile/Leetcode-solutions/tree/master/0100-same-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/thatcodingcinephile/Leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/thatcodingcinephile/Leetcode-solutions/tree/master/0100-same-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/thatcodingcinephile/Leetcode-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Brainteaser
 |  |
@@ -427,4 +429,12 @@ These solutions aren't efficient and not even solved using the DSA Concepts. How
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/thatcodingcinephile/Leetcode-solutions/tree/master/0020-valid-parentheses) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/thatcodingcinephile/Leetcode-solutions/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/thatcodingcinephile/Leetcode-solutions/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
